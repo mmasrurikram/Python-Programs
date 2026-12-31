@@ -1,0 +1,73 @@
+body{
+    
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-size: cover;
+    
+}
+
+
+.style1 {
+  color: red;
+  text-align: justify;
+  margin-bottom: 10px;
+}
+
+.style2 {
+  color: blue;
+  text-align: justify;
+  margin-bottom: 10px;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+h1 {
+  color: red;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 5px;
+  font-size: 45px;
+  text-shadow: 3px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
+}
+
+
+
+h2 {
+  color: green;
+  
+}
+
+h3 {
+  color: darkblue;
+  
+}
+
+h5, h6 {
+  color: rgb(124, 30, 30);
+}
+
+
+
+table {
+  background-color: white;
+  
+}
+
+
+p {
+  background-color: white;
+  padding: 10px;
+}
+
+
+ol, ul {
+  background-color: lightyellow;
+  padding: 15px;
+  padding-left: 30px;
+}
+

@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+body{
+    color: black;
+    background-color: bisque;
+    
+    
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    
+}
+
+h1{
+    color: red;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    margin: 30px 20px 0 20px;
+}
+
+.box1, .box2, .box3, .box4{
+    border: 2px solid orange;
+    border-style: double;
+    padding: 5px 5px 30px 10px;
+    border-radius: 5px;
+    background-color: white;
+    width: 100%;
+    text-align: justify;
+
+
+}
+
+.box1:hover{
+    background-color: rgb(87, 80, 153);
+    
+}
+
+.box2:hover{
+    background-color: rgb(87, 80, 153);
+    
+}
+.box3:hover{
+    background-color: rgb(87, 80, 153);
+    
+}
+.box4:hover{
+    background-color: rgb(87, 80, 153);
+    
+}
+

@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.left, .right{
+    border: 2px solid rgb(145, 6, 6);
+    /* border-radius: 5px; */
+    border-radius: 10px 5px 20px 0px;
+    border-style: groove;
+    
+}
+.left:hover{
+    background-color: rgb(87, 80, 153);
+    font-size: 50px;
+}
+
+.right:hover{
+    background-color: rgb(87, 80, 153);
+    font-size: 30px;
+}
+
+
+
+.left {
+    background-color: bisque;
+    padding: 150px;
+    /* padding-right: 250px;
+    padding-left: 250px;
+    padding-top: 100px; */
+    margin-top: 50px;
+    margin: 5px;
+}
+
+.right{
+    background-color: aqua;  
+    /* padding-left: 10px;
+    padding-right: 20px;
+    padding-bottom: 5px;
+    padding-top: 12px; */
+    padding: 10px 30px 50px 100px;
+    /* padding: 30px 40px; */
+
+
+}
